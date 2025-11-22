@@ -130,7 +130,7 @@ const dictionary = {
     description: [
       "Because ChatGPT gives you words — not results.",
       "InstaGrow is built on hundreds of proven content frameworks — strategies used in top marketing courses and viral creators’ playbooks.",
-      "So you don’t have to guess, prompt, or rewrite — it just works.",
+      "So you don’t have to guess, prompt, or rewrite — it just works!",
     ],
     columns: {
       instagrow: "InstaGrow",

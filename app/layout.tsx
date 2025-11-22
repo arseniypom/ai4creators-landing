@@ -3,6 +3,7 @@ import Script from "next/script"
 import { Analytics } from '@vercel/analytics/next';
 
 import "./globals.css"
+import { PostHogProvider } from "./providers"
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -56,8 +57,10 @@ gtag('config', 'AW-17744776646');`}
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
         suppressHydrationWarning
       >
-        {children}
-        <Analytics />
+        <PostHogProvider>
+          {children}
+          <Analytics />
+        </PostHogProvider>
       </body>
     </html>
   )
