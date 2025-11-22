@@ -100,6 +100,9 @@ export default async function RootPage() {
         description={waitlist.description}
         rotatingWords={waitlist.rotatingWords}
         bonuses={waitlist.bonuses}
+        stepsLine={waitlist.stepsLine}
+        bonusesToggleShow={waitlist.bonusesToggle.show}
+        bonusesToggleHide={waitlist.bonusesToggle.hide}
         payNowLabel={cta.pay_now}
       />
 

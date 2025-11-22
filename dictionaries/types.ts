@@ -97,6 +97,11 @@ export type Dictionary = {
   waitlist: {
     title: string
     description: string
+    stepsLine: readonly string[]
+    bonusesToggle: {
+      show: string
+      hide: string
+    }
     emailPlaceholder: string
     cta: string
     helper_text?: string

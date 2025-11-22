@@ -2,7 +2,7 @@ import type { Dictionary } from "./types"
 
 const dictionary = {
   cta: {
-    pay_now: "Join and get bonuses",
+    pay_now: "Start growing",
   },
   dialog: {
     title: "Enter your email",
@@ -207,11 +207,20 @@ const dictionary = {
     cta: "Contact us",
   },
   waitlist: {
-    title: "Join our Beta launch today",
+    title: "Try Now — $9 one‑time!",
     // description:
     //   "Pay $9 now and get your first Reels results in 24h + bonuses",
     description:
       "Pay $9 now and get your InstaGrow experience in 24h + bonuses!",
+    stepsLine: [
+      "1. Click the button below and fill in the form",
+      "2. We send you the payment link and gather all the details",
+      "3. You receive your personal IG strategy, 10 viral scripts and all the bonuses!",
+    ],
+    bonusesToggle: {
+      show: "Show bonuses",
+      hide: "Hide bonuses",
+    },
     emailPlaceholder: "Enter your email",
     cta: "Join beta",
     helper_text:
