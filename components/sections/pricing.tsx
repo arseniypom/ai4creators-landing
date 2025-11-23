@@ -48,6 +48,8 @@ export function PricingSection({
             key={tier.name}
             className={cn(
               'relative overflow-hidden rounded-3xl',
+              // Hide the second and third tiers on mobile and tablet
+              idx > 0 && 'hidden md:block',
               idx === 0
                 ? 'border border-zinc-200 bg-white shadow-[0_40px_120px_-60px_rgba(15,23,42,0.3)]'
                 : 'border border-dashed border-zinc-300 bg-zinc-50'

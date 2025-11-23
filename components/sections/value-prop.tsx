@@ -26,18 +26,21 @@ export function ValuePropSection({
         <h2 className="text-left text-2xl font-semibold sm:text-3xl">{title}</h2>
         {Array.isArray(description) ? (
           <div className="max-w-3xl text-left text-base text-zinc-600 sm:text-lg">
-            {description.map((line, idx) => (
-              <p key={idx} className={idx > 0 ? "mt-2" : undefined}>
-                {line}
-              </p>
-            ))}
+            {description.map((line, idx) => {
+              const isLast = idx === description.length - 1
+              return (
+                <p key={idx} className={idx > 0 ? "mt-2" : undefined}>
+                  {isLast ? <span className="font-semibold">{line}</span> : line}
+                </p>
+              )
+            })}
           </div>
         ) : (
           <p className="max-w-3xl text-left text-base text-zinc-600 sm:text-lg">{description}</p>
         )}
       </div>
 
-      <div className="mt-4 overflow-hidden mx-auto max-w-4xl">
+      <div className="hidden md:block mt-4 overflow-hidden mx-auto max-w-4xl">
         <div className="hidden grid-cols-[minmax(0,2fr)_minmax(0,0.5fr)_minmax(0,0.5fr)] border-b border-zinc-300 md:grid">
           <div />
           <div className="flex items-center justify-center bg-[#e3e7ff] px-8 py-4 text-sm font-semibold uppercase tracking-wide text-zinc-600 md:rounded-t-[2.5rem]">
